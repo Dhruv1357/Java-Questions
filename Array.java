@@ -33,6 +33,6 @@ public class Array
                 System.out.println("Marks of Student "+ j +" of classroom "+ i +" are: "+ arr[i-1][j-1]);
             }
         }
-        
+       
     }
 }
