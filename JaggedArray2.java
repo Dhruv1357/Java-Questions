@@ -4,7 +4,8 @@ import java.util.Scanner;
 public class JaggedArray2 
 {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) 
+{
         int students, classrooms, schools;
         System.out.println("Enter the number of schools:");
 
