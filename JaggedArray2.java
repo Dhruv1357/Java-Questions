@@ -22,7 +22,8 @@ public class JaggedArray2
         {
             a[i] = new int[classrooms][];
         }
-        for (int i = 0; i < schools; i++) {
+        for (int i = 0; i < schools; i++) 
+{
             for (int j = 0; j < a[i].length; j++) {
                 System.out.println("Enter the number of students in classroom " + (j + 1) + " of school " + (i + 1));
                 students = scan.nextInt();
