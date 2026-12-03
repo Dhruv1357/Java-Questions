@@ -19,9 +19,9 @@ public class JaggedArray2
         classrooms = scan.nextInt();
 
         for (int i = 0; i < schools; i++) 
-        {
+        
             a[i] = new int[classrooms][];
-        }
+        
         for (int i = 0; i < schools; i++) 
 {
             for (int j = 0; j < a[i].length; j++) {
